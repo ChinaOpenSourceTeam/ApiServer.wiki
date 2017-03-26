@@ -1,7 +1,8 @@
 ## Json接口数据格式
 
 > ApiServer采用Restful api设计风格。接口按功能模块划分。      
-登入接口不需要token，其他接口都需要添加。添加方式是：在请求head中添加Authorization：token值。
+登入接口不需要token，其他接口都需要添加。添加方式是：在请求head中添加Authorization：token值        
+同时在head还要带上loginName值 ，供后台校验。
 
 ### 系统接口
 
