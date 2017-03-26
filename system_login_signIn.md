@@ -15,7 +15,7 @@ http:xxxx:xx/system/login/signIn
 ```
 {  
 	“code”: 0 ， //返回码  
-	“result”： {    
+	“data”： {    
 		“token”: ”xxxxxxxx” //注册之后立即登录的token  
 	}，
         “message”：“成功”
