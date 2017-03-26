@@ -1,7 +1,7 @@
 ## 登录接口
 > Post请求URL：
 ```
-http:xxxx:xx/system/login/signIn
+http:xxxx:xx/system/user/saveUser
 ```
 > 输入参数
 
